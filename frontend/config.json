@@ -527,6 +527,14 @@
       }
     }
   },
+  "@openmrs/esm-patient-tests-app": {
+    "orders": {
+      "labOrderableConcepts": [
+        "1748a953-d12e-4be1-914c-f6b096c6cdef",
+        "b95d3040-2322-4cc3-8c10-d1444cf0ff9d"
+      ]
+    }
+  },
   "@ssemrapp/esm-service-queues-app": {
     "priorityConfigs": [
       {
