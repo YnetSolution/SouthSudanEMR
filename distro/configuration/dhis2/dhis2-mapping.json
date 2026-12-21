@@ -2482,6 +2482,19 @@
                     "source": "Outpatient visits where this was the primary diagnosis. Concept class is Misc, so clinicians cannot pick it as a diagnosis until its class is Diagnosis."
                 },
                 {
+                    "indicator": "CD_013_OPD",
+                    "name": "Guinea worm (OPD)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "NOT_ADMITTED",
+                        "conceptUuid": "b381e759-e3df-4d8d-ac35-bda3fce805e2",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Outpatient visits where this was the primary diagnosis."
+                },
+                {
                     "indicator": "CD_014_OPD",
                     "name": "Hepatitis A (OPD)",
                     "enabled": true,
@@ -2716,6 +2729,32 @@
                     "source": "Outpatient visits where this was the primary diagnosis."
                 },
                 {
+                    "indicator": "CD_032_OPD",
+                    "name": "Other Emerging Infectious Diseases (OPD)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "NOT_ADMITTED",
+                        "conceptUuid": "7a1aa33f-8ab2-4076-97a8-24daf91a679f",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Outpatient visits where this was the primary diagnosis."
+                },
+                {
+                    "indicator": "CD_033_OPD",
+                    "name": "Other NTDs (OPD)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "NOT_ADMITTED",
+                        "conceptUuid": "a2d103e4-cf4e-49d6-be43-4b560b61eda2",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Outpatient visits where this was the primary diagnosis."
+                },
+                {
                     "indicator": "CD_034_OPD",
                     "name": "Other Sexually Transmitted Infections (OPD)",
                     "enabled": true,
@@ -2764,6 +2803,19 @@
                         "conceptUuid": "114120AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                         "primaryDiagnosisOnly": true,
                         "admissionFilter": "NOT_ADMITTED"
+                    },
+                    "source": "Outpatient visits where this was the primary diagnosis."
+                },
+                {
+                    "indicator": "CD_038_OPD",
+                    "name": "Pneumococcal meningitis (OPD)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "NOT_ADMITTED",
+                        "conceptUuid": "548fef77-b14c-48e4-b215-b38a5e214099",
+                        "primaryDiagnosisOnly": true
                     },
                     "source": "Outpatient visits where this was the primary diagnosis."
                 },
@@ -3106,6 +3158,19 @@
                     "source": "Admitted patients with this as the primary diagnosis. Concept class is Misc, so clinicians cannot pick it as a diagnosis until its class is Diagnosis."
                 },
                 {
+                    "indicator": "CD_013_ADM",
+                    "name": "Guinea worm (Admissions)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "b381e759-e3df-4d8d-ac35-bda3fce805e2",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Admitted patients with this as the primary diagnosis."
+                },
+                {
                     "indicator": "CD_014_ADM",
                     "name": "Hepatitis A (Admissions)",
                     "enabled": true,
@@ -3340,6 +3405,32 @@
                     "source": "Admitted patients with this as the primary diagnosis."
                 },
                 {
+                    "indicator": "CD_032_ADM",
+                    "name": "Other Emerging Infectious Diseases (Admissions)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "7a1aa33f-8ab2-4076-97a8-24daf91a679f",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Admitted patients with this as the primary diagnosis."
+                },
+                {
+                    "indicator": "CD_033_ADM",
+                    "name": "Other NTDs (Admissions)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "a2d103e4-cf4e-49d6-be43-4b560b61eda2",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Admitted patients with this as the primary diagnosis."
+                },
+                {
                     "indicator": "CD_034_ADM",
                     "name": "Other Sexually Transmitted Infections (Admissions)",
                     "enabled": true,
@@ -3388,6 +3479,19 @@
                         "conceptUuid": "114120AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                         "primaryDiagnosisOnly": true,
                         "admissionFilter": "ADMITTED"
+                    },
+                    "source": "Admitted patients with this as the primary diagnosis."
+                },
+                {
+                    "indicator": "CD_038_ADM",
+                    "name": "Pneumococcal meningitis (Admissions)",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "548fef77-b14c-48e4-b215-b38a5e214099",
+                        "primaryDiagnosisOnly": true
                     },
                     "source": "Admitted patients with this as the primary diagnosis."
                 },
@@ -3730,6 +3834,19 @@
                     "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this. Concept class is Misc, so clinicians cannot pick it as a diagnosis until its class is Diagnosis."
                 },
                 {
+                    "indicator": "CD_013_DEATH",
+                    "name": "Guinea worm (Inpatient deaths)",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "b381e759-e3df-4d8d-ac35-bda3fce805e2",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this."
+                },
+                {
                     "indicator": "CD_014_DEATH",
                     "name": "Hepatitis A (Inpatient deaths)",
                     "enabled": true,
@@ -3964,6 +4081,32 @@
                     "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this."
                 },
                 {
+                    "indicator": "CD_032_DEATH",
+                    "name": "Other Emerging Infectious Diseases (Inpatient deaths)",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "7a1aa33f-8ab2-4076-97a8-24daf91a679f",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this."
+                },
+                {
+                    "indicator": "CD_033_DEATH",
+                    "name": "Other NTDs (Inpatient deaths)",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "a2d103e4-cf4e-49d6-be43-4b560b61eda2",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this."
+                },
+                {
                     "indicator": "CD_034_DEATH",
                     "name": "Other Sexually Transmitted Infections (Inpatient deaths)",
                     "enabled": true,
@@ -4012,6 +4155,19 @@
                         "conceptUuid": "114120AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
                         "primaryDiagnosisOnly": true,
                         "admissionFilter": "ADMITTED"
+                    },
+                    "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this."
+                },
+                {
+                    "indicator": "CD_038_DEATH",
+                    "name": "Pneumococcal meningitis (Inpatient deaths)",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "548fef77-b14c-48e4-b215-b38a5e214099",
+                        "primaryDiagnosisOnly": true
                     },
                     "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this."
                 },
@@ -4198,6 +4354,1528 @@
                     "source": "Deaths of admitted patients whose primary diagnosis in the fatal admission was this."
                 }
             ]
+        },
+        {
+            "code": "LAB_THEATRE_MONTHLY",
+            "name": "Laboratory and Theatre Monthly Summary (MoH F04)",
+            "periodType": "MONTHLY",
+            "enabled": true,
+            "indicators": [
+                {
+                    "indicator": "LAB_111",
+                    "name": "Blood grouping tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "300AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161473AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160232AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_112",
+                    "name": "Haematology tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "1019AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "21AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1015AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "729AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "679AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "678AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1018AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1017AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1016AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "851AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1338AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1336AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163426AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161431AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160225AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter. A full blood count is one test."
+                },
+                {
+                    "indicator": "LAB_113",
+                    "name": "Serology tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "4f9d0f32-de92-4d8b-b398-70321cb50c1c",
+                            "159430AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165301AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161472AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "7b3b1330-cdf0-4a64-9cc2-f2f2209e5707",
+                            "1325AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165302AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161471AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "5d22b876-164c-480e-bfbc-093be5ef4553",
+                            "1040AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1326AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "65cb65b9-0c39-45c8-84cc-d9f91afcc148",
+                            "e09e82fe-f1d0-4159-973e-df5e4b33c93d",
+                            "3ec5f5b3-1ff9-448b-b912-4a67ad39b9b5",
+                            "299AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "da621b3b-ed80-4dad-9f80-ff5d3e0c6554",
+                            "165562AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "c2f57472-aa0d-4ac5-b505-b3d5dbbc800e",
+                            "737d5168-0424-4b40-add4-c3fd38052ee2",
+                            "306AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "ecad22d3-4d9f-4ffb-94ff-e75827be5f0a",
+                            "163620AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "305AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161470AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "a6d6f1eb-8524-474c-8aac-c5424deb5e0d"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_114",
+                    "name": "Stool tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "161451AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "304AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161447AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161450AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161449AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161448AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "159362AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "b7d11b20-d405-4555-9f7e-45a32ac52a5e",
+                            "aef17329-e8c7-4782-a0dd-71ea592990c1",
+                            "dd273306-b416-42cd-8e16-6dd20140066c",
+                            "163348AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_115",
+                    "name": "Urinalysis tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "302AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161445AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163697AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "51244c48-8711-4b89-a264-199ea0306c8f",
+                            "1369AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160735AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163696AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163695AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163692AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163689AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163688AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163687AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163686AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163684AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163683AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "159734AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "159733AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_116",
+                    "name": "Biochemistry tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "161488AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "953AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "857AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "790AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "785AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "717AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "655AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "654AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "653AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163699AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1133AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "887AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1458AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160912AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160914AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_117",
+                    "name": "Microbiology tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "93a428a7-d02c-4319-ba2e-b0fe5c30c1d3",
+                            "ab1d06e9-060d-484c-b7d7-24f49e73d32f",
+                            "8dc6999d-ad1b-43d9-85a1-76b8fc6672e2",
+                            "307AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161461AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161460AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161459AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_118",
+                    "name": "Total tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "300AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161473AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160232AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1019AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "21AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1015AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "729AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "679AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "678AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1018AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1017AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1016AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "851AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1338AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1336AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163426AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161431AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160225AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "4f9d0f32-de92-4d8b-b398-70321cb50c1c",
+                            "159430AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165301AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161472AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "7b3b1330-cdf0-4a64-9cc2-f2f2209e5707",
+                            "1325AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165302AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161471AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "5d22b876-164c-480e-bfbc-093be5ef4553",
+                            "1040AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1326AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "65cb65b9-0c39-45c8-84cc-d9f91afcc148",
+                            "e09e82fe-f1d0-4159-973e-df5e4b33c93d",
+                            "3ec5f5b3-1ff9-448b-b912-4a67ad39b9b5",
+                            "299AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "da621b3b-ed80-4dad-9f80-ff5d3e0c6554",
+                            "165562AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "c2f57472-aa0d-4ac5-b505-b3d5dbbc800e",
+                            "737d5168-0424-4b40-add4-c3fd38052ee2",
+                            "306AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "ecad22d3-4d9f-4ffb-94ff-e75827be5f0a",
+                            "163620AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "305AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161470AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "a6d6f1eb-8524-474c-8aac-c5424deb5e0d",
+                            "161451AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "304AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161447AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161450AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161449AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161448AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "159362AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "b7d11b20-d405-4555-9f7e-45a32ac52a5e",
+                            "aef17329-e8c7-4782-a0dd-71ea592990c1",
+                            "dd273306-b416-42cd-8e16-6dd20140066c",
+                            "163348AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "302AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161445AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163697AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "51244c48-8711-4b89-a264-199ea0306c8f",
+                            "1369AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160735AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163696AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163695AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163692AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163689AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163688AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163687AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163686AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163684AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163683AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "159734AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "159733AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161488AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "953AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "857AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "790AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "785AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "717AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "655AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "654AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "653AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "163699AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1133AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "887AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1458AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160912AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160914AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "93a428a7-d02c-4319-ba2e-b0fe5c30c1d3",
+                            "ab1d06e9-060d-484c-b7d7-24f49e73d32f",
+                            "8dc6999d-ad1b-43d9-85a1-76b8fc6672e2",
+                            "307AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161461AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161460AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161459AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Every test in 111 to 117; the categories do not overlap, so this is their sum."
+                },
+                {
+                    "indicator": "LAB_121_TESTS",
+                    "name": "Malaria RDT - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "67e30142-dcb0-4be8-a201-9a0581e5bd5d",
+                            "1643AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_121_POS",
+                    "name": "Malaria RDT - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "67e30142-dcb0-4be8-a201-9a0581e5bd5d",
+                            "1643AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_122_TESTS",
+                    "name": "Malaria blood slides - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "97b3b647-1c21-44db-8860-464bb448baf2",
+                            "32AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_122_POS",
+                    "name": "Malaria blood slides - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "97b3b647-1c21-44db-8860-464bb448baf2",
+                            "32AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "78763e68-104e-465d-8ce3-35f9edfb083d",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69",
+                            "161246AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161247AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161248AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Slides where parasites were seen."
+                },
+                {
+                    "indicator": "LAB_128_TESTS",
+                    "name": "Salmonella RDT - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "da621b3b-ed80-4dad-9f80-ff5d3e0c6554",
+                            "165562AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "c2f57472-aa0d-4ac5-b505-b3d5dbbc800e"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_128_POS",
+                    "name": "Salmonella RDT - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "da621b3b-ed80-4dad-9f80-ff5d3e0c6554",
+                            "165562AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "c2f57472-aa0d-4ac5-b505-b3d5dbbc800e"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_129_TESTS",
+                    "name": "Helicobacter pylori RDT - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "ecad22d3-4d9f-4ffb-94ff-e75827be5f0a",
+                            "163620AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "dd273306-b416-42cd-8e16-6dd20140066c",
+                            "163348AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter. Antibody and antigen tests."
+                },
+                {
+                    "indicator": "LAB_129_POS",
+                    "name": "Helicobacter pylori RDT - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "ecad22d3-4d9f-4ffb-94ff-e75827be5f0a",
+                            "163620AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "dd273306-b416-42cd-8e16-6dd20140066c",
+                            "163348AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_130_TESTS",
+                    "name": "Brucellosis RDT - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "305AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_130_POS",
+                    "name": "Brucellosis RDT - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "305AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_133_TESTS",
+                    "name": "Sickle cell test - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "161431AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160225AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_133_POS",
+                    "name": "Sickle cell test - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "161431AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160225AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_134_TESTS",
+                    "name": "TB microscopy slides (ZN/FM) - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "307AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161461AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161460AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161459AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_134_POS",
+                    "name": "TB microscopy slides (ZN/FM) - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "307AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161461AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161460AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161459AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_136_TESTS",
+                    "name": "Diabetes (blood glucose) - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "887AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1458AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160912AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "160914AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_141",
+                    "name": "Haemoglobin below 7 g/dL",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "21AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "valueRange": "<7"
+                    },
+                    "source": "Haemoglobin results below 7, including those inside a full blood count."
+                },
+                {
+                    "indicator": "LAB_142",
+                    "name": "Haemoglobin 7 to 10 g/dL",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "21AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "valueRange": "7-10"
+                    },
+                    "source": "Haemoglobin results from 7 to 10 inclusive."
+                },
+                {
+                    "indicator": "LAB_143",
+                    "name": "Haemoglobin above 10 g/dL",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "21AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "valueRange": ">10"
+                    },
+                    "source": "Haemoglobin results above 10."
+                },
+                {
+                    "indicator": "LAB_151_TESTS",
+                    "name": "HBsAg - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "4f9d0f32-de92-4d8b-b398-70321cb50c1c",
+                            "159430AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165301AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161472AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_151_POS",
+                    "name": "HBsAg - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "4f9d0f32-de92-4d8b-b398-70321cb50c1c",
+                            "159430AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165301AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161472AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_152_TESTS",
+                    "name": "HCV - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "7b3b1330-cdf0-4a64-9cc2-f2f2209e5707",
+                            "1325AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165302AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161471AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_152_POS",
+                    "name": "HCV - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "7b3b1330-cdf0-4a64-9cc2-f2f2209e5707",
+                            "1325AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "165302AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161471AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_153_TESTS",
+                    "name": "HIV - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "5d22b876-164c-480e-bfbc-093be5ef4553",
+                            "1040AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1326AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "65cb65b9-0c39-45c8-84cc-d9f91afcc148",
+                            "e09e82fe-f1d0-4159-973e-df5e4b33c93d"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "LAB_153_POS",
+                    "name": "HIV - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "5d22b876-164c-480e-bfbc-093be5ef4553",
+                            "1040AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "1326AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "65cb65b9-0c39-45c8-84cc-d9f91afcc148",
+                            "e09e82fe-f1d0-4159-973e-df5e4b33c93d"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_161_TESTS",
+                    "name": "RPR / VDRL - tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "3ec5f5b3-1ff9-448b-b912-4a67ad39b9b5",
+                            "299AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter. VDRL is the syphilis screening test recorded in SSEMR."
+                },
+                {
+                    "indicator": "LAB_161_POS",
+                    "name": "RPR / VDRL - positive",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "3ec5f5b3-1ff9-448b-b912-4a67ad39b9b5",
+                            "299AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "LAB_301",
+                    "name": "Tooth extractions",
+                    "enabled": true,
+                    "strategy": "OBSERVATIONS_BY_CONCEPT",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "d7183d0d-1f07-4dc4-a16a-a66e9e4a22b3",
+                        "answerConceptUuids": [
+                            "bbe168c4-d6ba-449f-b900-3100c585dbfb",
+                            "28b3d4af-7e1a-4a32-b7a7-f953e01876d9",
+                            "d51be43f-4781-4b58-833e-2b08badcb84f",
+                            "b612c8fd-34e7-4c92-ab13-3054184dd557"
+                        ]
+                    },
+                    "source": "Dental form: procedure recorded as an extraction."
+                },
+                {
+                    "indicator": "LAB_302",
+                    "name": "Dental fillings",
+                    "enabled": true,
+                    "strategy": "OBSERVATIONS_BY_CONCEPT",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "d7183d0d-1f07-4dc4-a16a-a66e9e4a22b3",
+                        "answerConceptUuids": [
+                            "3b7fcddc-092d-4e4a-81ff-57e2e9d61e23"
+                        ]
+                    },
+                    "source": "Dental form: procedure recorded as a filling."
+                }
+            ],
+            "wards": []
+        },
+        {
+            "code": "MALARIA_MONTHLY",
+            "name": "Malaria Screening and Treatment Monthly Summary (MoH F07)",
+            "periodType": "MONTHLY",
+            "enabled": true,
+            "indicators": [
+                {
+                    "indicator": "MAL_101",
+                    "name": "Total number of fever cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "140238AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with a Fever diagnosis, primary or not."
+                },
+                {
+                    "indicator": "MAL_102",
+                    "name": "Total mRDT done in the lab",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "67e30142-dcb0-4be8-a201-9a0581e5bd5d",
+                            "1643AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "MAL_103",
+                    "name": "Total microscopy tests done in lab",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "97b3b647-1c21-44db-8860-464bb448baf2",
+                            "32AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Lab results recorded in the period, one per test per encounter."
+                },
+                {
+                    "indicator": "MAL_104",
+                    "name": "Total positive mRDT tests",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "67e30142-dcb0-4be8-a201-9a0581e5bd5d",
+                            "1643AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69"
+                        ]
+                    },
+                    "source": "Results with a reactive or positive answer."
+                },
+                {
+                    "indicator": "MAL_105",
+                    "name": "Total positive microscopy slides",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "97b3b647-1c21-44db-8860-464bb448baf2",
+                            "32AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "78763e68-104e-465d-8ce3-35f9edfb083d",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69",
+                            "161246AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161247AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161248AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Slides where parasites were seen."
+                },
+                {
+                    "indicator": "MAL_106",
+                    "name": "Confirmed cases (104 + 105)",
+                    "enabled": true,
+                    "strategy": "TEST_RESULTS",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "67e30142-dcb0-4be8-a201-9a0581e5bd5d",
+                            "1643AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "97b3b647-1c21-44db-8860-464bb448baf2",
+                            "32AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ],
+                        "answerConceptUuids": [
+                            "1228AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "29e0c25a-02c8-4ee8-aa43-8296e9b341d4",
+                            "703AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "3aeed9a2-4c74-4945-9067-63da3386b102",
+                            "5779cbc4-f8c3-410c-9bc5-a67ffccc2c69",
+                            "1065AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "78763e68-104e-465d-8ce3-35f9edfb083d",
+                            "161246AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161247AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                            "161248AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                        ]
+                    },
+                    "source": "Positive RDTs plus positive slides, as the form defines it."
+                },
+                {
+                    "indicator": "MAL_108",
+                    "name": "Severe malaria cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "160155AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with a Severe malaria diagnosis, primary or not."
+                },
+                {
+                    "indicator": "MAL_201",
+                    "name": "Uncomplicated cases treated with ACT (ASAQ or AL)",
+                    "enabled": true,
+                    "strategy": "DRUG_ORDERS",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "98ba74de-b779-4662-96fa-bcd299bfb11f",
+                            "6acea817-7bd2-41ef-bcfb-f21098541927",
+                            "dc4ddc1e-85f3-44d9-a66e-cb25826b3ece",
+                            "f785c1d6-4cf8-4d1c-a926-9d1a3ad8e250"
+                        ],
+                        "conceptUuid": "116128AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                    },
+                    "source": "Artemether-lumefantrine ordered in a visit with a Malaria diagnosis."
+                },
+                {
+                    "indicator": "MAL_202",
+                    "name": "Uncomplicated cases treated with other anti-malarials",
+                    "enabled": true,
+                    "strategy": "DRUG_ORDERS",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "36d8bcf5-01f1-4c60-ac78-a7b5ccd31f2d"
+                        ],
+                        "conceptUuid": "116128AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                    },
+                    "source": "Oral quinine ordered in a visit with a Malaria diagnosis."
+                },
+                {
+                    "indicator": "MAL_203",
+                    "name": "Uncomplicated cases treated with injectable anti-malarials",
+                    "enabled": true,
+                    "strategy": "DRUG_ORDERS",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "1d3562ab-c28e-481a-a41f-2ba9a7c154e0"
+                        ],
+                        "conceptUuid": "116128AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                    },
+                    "source": "Injectable artesunate ordered in a visit with a Malaria diagnosis."
+                },
+                {
+                    "indicator": "MAL_204",
+                    "name": "Severe cases treated with injectable artemether or artesunate",
+                    "enabled": true,
+                    "strategy": "DRUG_ORDERS",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "1d3562ab-c28e-481a-a41f-2ba9a7c154e0"
+                        ],
+                        "conceptUuid": "160155AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                    },
+                    "source": "Injectable artesunate ordered in a visit with a Severe malaria diagnosis."
+                },
+                {
+                    "indicator": "MAL_205",
+                    "name": "Severe cases treated with other malaria treatment",
+                    "enabled": true,
+                    "strategy": "DRUG_ORDERS",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuids": [
+                            "36d8bcf5-01f1-4c60-ac78-a7b5ccd31f2d"
+                        ],
+                        "conceptUuid": "160155AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+                    },
+                    "source": "Quinine ordered in a visit with a Severe malaria diagnosis."
+                },
+                {
+                    "indicator": "MAL_209",
+                    "name": "Total admissions due to malaria",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ADMITTED",
+                        "conceptUuid": "116128AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": true
+                    },
+                    "source": "Admitted patients with Malaria as the primary diagnosis."
+                },
+                {
+                    "indicator": "MAL_210",
+                    "name": "Total deaths due to malaria",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "AGE",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "116128AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where Malaria was diagnosed in the visit open at the time of death."
+                }
+            ],
+            "wards": []
+        },
+        {
+            "code": "IDSR_WEEKLY",
+            "name": "Weekly Disease Report (IDSR priority diseases)",
+            "periodType": "WEEKLY",
+            "enabled": true,
+            "indicators": [
+                {
+                    "indicator": "IDSR_001_CASES",
+                    "name": "Acute Flaccid Paralysis - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "160426AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_001_DEATHS",
+                    "name": "Acute Flaccid Paralysis - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "160426AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_002_CASES",
+                    "name": "Animal bites (suspected rabies) - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "5ff9caac-fa73-4bff-b518-81040837d089",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_002_DEATHS",
+                    "name": "Animal bites (suspected rabies) - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "5ff9caac-fa73-4bff-b518-81040837d089",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_003_CASES",
+                    "name": "Cholera - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "122604AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_003_DEATHS",
+                    "name": "Cholera - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "122604AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_004_CASES",
+                    "name": "Dysentery - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "152AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_004_DEATHS",
+                    "name": "Dysentery - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "152AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_005_CASES",
+                    "name": "Guinea worm - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "b381e759-e3df-4d8d-ac35-bda3fce805e2",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_005_DEATHS",
+                    "name": "Guinea worm - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "b381e759-e3df-4d8d-ac35-bda3fce805e2",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_006_CASES",
+                    "name": "Malaria - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "116128AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_006_DEATHS",
+                    "name": "Malaria - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "116128AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_007_CASES",
+                    "name": "Measles - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "134561AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_007_DEATHS",
+                    "name": "Measles - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "134561AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_008_CASES",
+                    "name": "Bacterial meningitis - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "121255AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_008_DEATHS",
+                    "name": "Bacterial meningitis - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "121255AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_009_CASES",
+                    "name": "Neonatal tetanus - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "124954AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_009_DEATHS",
+                    "name": "Neonatal tetanus - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "124954AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_010_CASES",
+                    "name": "Plague - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "114120AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_010_DEATHS",
+                    "name": "Plague - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "114120AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_011_CASES",
+                    "name": "Yellow fever - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "122759AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_011_DEATHS",
+                    "name": "Yellow fever - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "122759AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_012_CASES",
+                    "name": "Other Viral Haemorrhagic Fevers - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "123112AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_012_DEATHS",
+                    "name": "Other Viral Haemorrhagic Fevers - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "123112AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_013_CASES",
+                    "name": "Severe Acute Respiratory Infection (SARI) - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "159222AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_013_DEATHS",
+                    "name": "Severe Acute Respiratory Infection (SARI) - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "159222AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_014_CASES",
+                    "name": "Typhoid Fever - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "141AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_014_DEATHS",
+                    "name": "Typhoid Fever - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "141AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_015_CASES",
+                    "name": "Hepatitis A - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "123107AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_015_DEATHS",
+                    "name": "Hepatitis A - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "123107AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_016_CASES",
+                    "name": "Hepatitis E - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "152665AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_016_DEATHS",
+                    "name": "Hepatitis E - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "152665AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                },
+                {
+                    "indicator": "IDSR_017_CASES",
+                    "name": "Other Emerging Infectious Diseases - cases",
+                    "enabled": true,
+                    "strategy": "DIAGNOSES",
+                    "disaggregation": "AGE_SEX",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "7a1aa33f-8ab2-4076-97a8-24daf91a679f",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Encounters with this diagnosis, primary or not, outpatient or admitted."
+                },
+                {
+                    "indicator": "IDSR_017_DEATHS",
+                    "name": "Other Emerging Infectious Diseases - deaths",
+                    "enabled": true,
+                    "strategy": "DEATHS",
+                    "disaggregation": "TOTAL",
+                    "parameters": {
+                        "admissionFilter": "ANY",
+                        "conceptUuid": "7a1aa33f-8ab2-4076-97a8-24daf91a679f",
+                        "primaryDiagnosisOnly": false
+                    },
+                    "source": "Deaths where this was diagnosed in the visit open at the time of death."
+                }
+            ],
+            "wards": []
         }
     ]
 }

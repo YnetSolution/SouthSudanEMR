@@ -1,0 +1,5 @@
+Uuid,Void/Retire,Same as mappings,Fully specified name:en,Short name:en,Description:en,Data class,Data type,Answers,Members,_version:1,_order:1002
+b381e759-e3df-4d8d-ac35-bda3fce805e2,,,Dracunculiasis (Guinea worm disease),Guinea worm,Reported as Guinea worm on MoH F1B (IDSR priority disease and NTD).,Diagnosis,N/A,,,,
+548fef77-b14c-48e4-b215-b38a5e214099,,,Pneumococcal meningitis,,Reported as Pneumococcal meningitis on MoH F1B.,Diagnosis,N/A,,,,
+7a1aa33f-8ab2-4076-97a8-24daf91a679f,,,Other emerging infectious disease,,Catch-all line on MoH F1B for an emerging infectious disease with no diagnosis of its own.,Diagnosis,N/A,,,,
+a2d103e4-cf4e-49d6-be43-4b560b61eda2,,,Other neglected tropical disease,Other NTD,Catch-all line on MoH F1B for a neglected tropical disease with no diagnosis of its own.,Diagnosis,N/A,,,,
